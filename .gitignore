@@ -1,0 +1,16 @@
+*.exe
+knn_classifier
+test_knn
+
+compile_commands.json
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+docs/
+html/
+latex/
+
+.DS_Store
+Thumbs.db
