@@ -32,11 +32,11 @@ This project was developed as a school assignment. It implements a balanced K-D 
 
 Tested on synthetic 5D datasets (`K = 5`, `1000` search queries averaged over 5 runs):
 
-| Dataset size | K-D Tree build | K-D Tree search | Brute-Force search | Speedup |
+| Dataset | K-D Tree build | K-D Tree search | Brute-Force search | Search speedup |
 | :--- | :---: | :---: | :---: | :---: |
-| **20,000 points** | 46.0 ms | 24.0 ms | 571.8 ms | **23.8x** |
-| **100,000 points** | 414.0 ms | 48.8 ms | 3,912.4 ms | **80.2x** |
-| **500,000 points** | 3,297.8 ms | 74.0 ms | 19,973.8 ms | **269.9x** |
+| **20,000 points** | 52.4 ms | 33.0 ms | 395.3 ms | **12.0x** |
+| **100,000 points** | 351.1 ms | 43.0 ms | 2,266.9 ms | **52.7x** |
+| **500,000 points** | 2,528.5 ms | 55.2 ms | 11,321.5 ms | **204.9x** |
 
 ## Usage
 
