@@ -54,7 +54,7 @@ docker build -t knn-classifier . && docker run --rm knn-classifier
 Run the unit test suite inside the Docker container:
 
 ```bash
-docker run --rm knn-classifier sh -c "g++ -O3 -fopenmp -Isrc tests/knn_test.cpp src/kd_tree.cpp -o knn_test && ./knn_test"
+docker run --rm knn-classifier sh -c "g++ -O3 -fopenmp -Isrc tests/test_knn.cpp src/kd_tree.cpp -o test_knn && ./test_knn"
 ```
 
 ## Documentation
